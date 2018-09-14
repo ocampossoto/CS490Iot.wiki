@@ -7,12 +7,12 @@ For the actual in class project we had to connect it to twitter.
 Since I also did the email portion I will show the code for both.   
 In the image first we get the timestamp and send it to the weather api block. Then we take the timestamp and the result from the weather api and add a topic to the "msg". Finally, we use two different functions to extract a formatted and the weather description. Followed by joining the data into the payload. Once joined we extract this into a string and submit it to the email and twitter. 
 
-Code:
+## Code:
 ![](https://raw.githubusercontent.com/ocampossoto/CS490Iot/master/lesson4/code.PNG)
 
-Twitter: 
+## Twitter: 
 ![](https://raw.githubusercontent.com/ocampossoto/CS490Iot/master/lesson4/twitter.PNG)
 
-Email Screenshot: 
+## Email Screenshot: 
 ![](https://raw.githubusercontent.com/ocampossoto/CS490Iot/master/lesson4/email.PNG)
 
