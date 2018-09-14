@@ -13,6 +13,6 @@ Code:
 Twitter: 
 ![](https://raw.githubusercontent.com/ocampossoto/CS490Iot/master/lesson4/twitter.PNG)
 
-Email: 
+Email:
 ![](https://raw.githubusercontent.com/ocampossoto/CS490Iot/master/lesson4/email.PNG)
 
